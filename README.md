@@ -33,14 +33,14 @@ Facts: `fact_order_items`, `fact_payments`, `fact_reviews`.
 
 | Order | File | What it does |
 |---|---|---|
-| 1 | `Bronze.ipynb` | Loads the CSV files into Delta tables unchanged |
-| 2 | `Silver.ipynb` | Cleans and standardizes the data |
+| 1 | `Bronze (1).ipynb` | Loads the CSV files into Delta tables unchanged |
+| 2 | `Silver (1).ipynb` | Cleans and standardizes the data |
 | 3 | `Relationship.sql` | Adds primary and foreign keys (run once) |
 | 4 | `Gold.ipynb` | Builds the star schema |
 | 5 | `load_postgres.ipynb` | Writes the Gold tables to PostgreSQL over JDBC |
-| 6 | `06_quality_checks.ipynb` | Checks row counts, nulls and referential integrity; logs rejected reviews |
+| 6 | `quality_checks.ipynb` | Checks row counts, nulls and referential integrity; logs rejected reviews |
 
-`07_data_sample.ipynb` is optional and creates the sample files.
+`data_sample.ipynb` is optional and creates the sample files.
 
 4. Before step 5, create your own Lakebase (PostgreSQL) project with a password role, and replace the host and user in the notebook. The password is typed at run time and is never stored in the code.
 
